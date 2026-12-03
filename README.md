@@ -17,7 +17,7 @@ A free GitHub account is needed to open an issue.
 ## Key features
 
 ### Browse
-Pick a **class** (or Any) and the app fills in that class's spell tradition. Classes with more than one tradition, such as the sorcerer or witch, start with none selected so you can choose. Set a rank range, search spell names (including pre-remaster names) and descriptions, and sort results by rating, rank or name. By default results are sorted by rating, high to low, with higher-rank spells first on ties.
+Pick a **class** (or Any) and the app fills in that class's spell tradition. Classes with more than one tradition, such as the sorcerer or witch, start with none selected so you can choose. Set a rank range, search spell names (including pre-remaster names) and descriptions, and sort results by rating, rank or name (the arrow button flips the direction). By default results are sorted by rating, high to low, with higher-rank spells first on ties.
 
 - **Subclass and domains:** A subclass filter appears under Class with the right label for each class (Bloodline, Arcane School, Patron, Mystery, Muse, Druidic Order and so on). Choosing one hides focus spells that only other subclasses get, and sets the tradition when the subclass fixes it. Clerics, champions and oracles also get a multi-select **Domains** filter.
 - **Spell ratings:** Each spell shows a rating out of 5 stars with a reason for the rating. When a class is selected, class-specific notes can raise or lower the rating, and they appear on their own line. A **Spell rating** filter narrows results to 5 through 1 stars or unrated.
@@ -25,11 +25,14 @@ Pick a **class** (or Any) and the app fills in that class's spell tradition. Cla
 - **Spell categories:** Buff, Single-target damage, Area damage, Debuff, Affliction (inflicts a poison, disease or curse), Control, Healing, Protection, Utility, Stealth, Detection, Traversal, Summon and Wall. A spell can have several categories.
 - **Alternative spell source:** Find spells you can get from a feat, a class feature or choice, an ancestry, heritage or background, an item, a ritual, an archetype-only focus spell, or a legacy option with no remaster source.
 - **Spell properties:** Filter by casting time, duration, targets, range, area, traits, heightening, damage type and conditions imposed.
-- **More filters:** Spell type (cantrip, spell, focus, ritual), defense (Fortitude, Reflex, Will or AC, basic or not), whether the spell can be modified by a feat or item, rarity, content (Remaster or Legacy) and source book. Each filter can include or exclude values.
-- **Hide spells:** Hide any spell you don't want to see again. Hidden spells have their own tab, where you can restore them.
+- **Other filters:** Spell type (cantrip, spell, focus, ritual), defense (Fortitude, Reflex, Will or AC, basic or not), whether the spell can be modified by a feat or item, rarity, content (Remaster or Legacy) and source book. Each filter can include or exclude values.
+- **More filters:** The pane starts with the most-used filters. The More filters button at the bottom lets you add, remove and reorder filters in the pane; your choice is saved in this browser.
+- **Active filter chips:** Every applied filter shows as a chip above the results. Click a chip to remove it, or Clear all to reset everything except your class and subclass.
+- **Advanced Sorting:** Sort by several criteria at once (rating, rank, name, spell type, rarity, casting time, range, source book), each with its own direction. The Sort by menu then shows Custom.
+- **Hide spells:** Hide any spell you don't want to see again. Hidden spells have their own tab, where you can expand them like any result and restore them.
 
 ### Saved Spell Lists
-Save spells to named lists, such as spells to learn at your next level or a list for each character. Click the list icon on a result card to add the spell to one or more lists or start a new one. The Saved spell lists tab shows each list sorted by rank. Lists can be renamed, deleted, exported to a file and imported. They are stored in your browser.
+Save spells to named lists, such as spells to learn at your next level or a list for each character. Click the list icon on a result card to add the spell to one or more lists or start a new one. The Saved spell lists tab shows each list sorted by rank. The browse filters apply here and on the Hidden spells tab too. Lists can be renamed, deleted, exported to a file and imported. They are stored in your browser.
 
 ### Presets and sharing
 Save your current filters as a named preset, or copy a share code that someone else can paste in to load the same filters.
