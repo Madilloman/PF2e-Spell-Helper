@@ -53,6 +53,9 @@ The whole app is a single self-contained page (`index.html`) that runs in the br
 
 Spell data is a snapshot as of 11/16/2026 from the open-source [Foundry VTT PF2e System](https://github.com/foundryvtt/pf2e). Categories, conditions and sources are assigned by text matching with some manual corrections, so there may be edge cases where they do not align with the spell; check the [Archives of Nethys](https://2e.aonprd.com/) link to confirm spell details. Ratings are opinions, not official rules.
 
+## AI Use
+Claude was used to build the website and compile information on initial spell ratings and summaries.  I am in the process of manually reviewing and curating spell these ratings and summaries.
+
 ## Legal
 
 See [NOTICE.md](NOTICE.md).
